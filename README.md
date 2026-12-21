@@ -81,12 +81,4 @@ Protocol hash: `123534694c5185796e820524000f1f8fe581839c1a88a830c2e5a45fba9959fc
 - [ ] **Everyone**: agree on what the "record" to hash is, prepare the 4-minute demo, review the 8 core concepts of the guide
 - [ ] **Before the evaluation**: tell the instructor the team is ready; the report is due 24 hours before session 3
 
-## Limitations
 
-- A single orderer: no fault tolerance.
-- Refused attempts are never written to the chain, so they do not appear in the history.
-- A hash of a short text can be guessed: in production, a **salt** is required.
-- The link proves that a record existed **at a given time**, not that its content is **true**.
-
-مو الأستاذ بلي واجدين.
-- rapport يتسلّم 24 ساعة قبل session 3.
