@@ -1,0 +1,58 @@
+[
+  {
+    "txId": "b4d56e27f5bef64775e0999acb4d966f178e17332d103daff6b5e6b7d28611aa",
+    "timestamp": "2026-12-21T12:44:01.000Z",
+    "isDelete": false,
+    "value": {
+      "docType": "protocol",
+      "trialId": "T134335",
+      "version": 1,
+      "protocolHash": "123534694c5185796e820524000f1f8fe581839c1a88a830c2e5a45fba9959fc",
+      "primaryEndpoint": "overall_survival",
+      "status": "RESULTS_PUBLISHED",
+      "updatedAt": "2026-12-21T12:44:01.000Z"
+    }
+  },
+  {
+    "txId": "acb86a98e6d2d6f2d997973345e65428bf1c4230b10f25ff5e4d9fc69ddc55d5",
+    "timestamp": "2026-12-21T12:43:50.000Z",
+    "isDelete": false,
+    "value": {
+      "docType": "protocol",
+      "trialId": "T134335",
+      "version": 1,
+      "protocolHash": "123534694c5185796e820524000f1f8fe581839c1a88a830c2e5a45fba9959fc",
+      "primaryEndpoint": "overall_survival",
+      "status": "DATA_LOCKED",
+      "updatedAt": "2026-12-21T12:43:50.000Z"
+    }
+  },
+  {
+    "txId": "6491c4b692367734bf9a47eb51378d60d4b7572616ecba5d1420395fb005efbe",
+    "timestamp": "2026-12-21T12:43:39.000Z",
+    "isDelete": false,
+    "value": {
+      "docType": "protocol",
+      "trialId": "T134335",
+      "version": 1,
+      "protocolHash": "123534694c5185796e820524000f1f8fe581839c1a88a830c2e5a45fba9959fc",
+      "primaryEndpoint": "overall_survival",
+      "status": "RECRUITING",
+      "updatedAt": "2026-12-21T12:43:39.000Z"
+    }
+  },
+  {
+    "txId": "834197039c5973b547e655818a0e75d19479aaf3d17043422f45707575a1a50e",
+    "timestamp": "2026-12-21T12:43:35.000Z",
+    "isDelete": false,
+    "value": {
+      "docType": "protocol",
+      "trialId": "T134335",
+      "version": 1,
+      "protocolHash": "123534694c5185796e820524000f1f8fe581839c1a88a830c2e5a45fba9959fc",
+      "primaryEndpoint": "overall_survival",
+      "status": "REGISTERED",
+      "updatedAt": "2026-12-21T12:43:35.000Z"
+    }
+  }
+]

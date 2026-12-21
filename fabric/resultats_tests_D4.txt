@@ -1,0 +1,71 @@
+
+=== Essai T134335 - enregistrement du protocole (Org1) ===
+hash du protocole : 123534694c5185796e820524000f1f8fe581839c1a88a830c2e5a45fba9959fc
+[34m2026-12-21 13:43:35.786 CET 004e INFO[0m [chaincodeCmd] [34;1mchaincodeInvokeOrQuery[0m -> Chaincode invoke successful. result: status:200 payload:"{\"docType\":\"protocol\",\"trialId\":\"T134335\",\"version\":1,\"protocolHash\":\"123534694c5185796e820524000f1f8fe581839c1a88a830c2e5a45fba9959fc\",\"primaryEndpoint\":\"overall_survival\",\"status\":\"REGISTERED\",\"updatedAt\":\"2026-12-21T12:43:35.000Z\"}"
+{
+  "docType": "protocol",
+  "trialId": "T134335",
+  "version": 1,
+  "protocolHash": "123534694c5185796e820524000f1f8fe581839c1a88a830c2e5a45fba9959fc",
+  "primaryEndpoint": "overall_survival",
+  "status": "REGISTERED",
+  "updatedAt": "2026-12-21T12:43:35.000Z"
+}
+
+=== Passage en recrutement ===
+[34m2026-12-21 13:43:39.324 CET 004e INFO[0m [chaincodeCmd] [34;1mchaincodeInvokeOrQuery[0m -> Chaincode invoke successful. result: status:200 payload:"{\"docType\":\"protocol\",\"trialId\":\"T134335\",\"version\":1,\"protocolHash\":\"123534694c5185796e820524000f1f8fe581839c1a88a830c2e5a45fba9959fc\",\"primaryEndpoint\":\"overall_survival\",\"status\":\"RECRUITING\",\"updatedAt\":\"2026-12-21T12:43:39.000Z\"}"
+
+=== Plan statistique partage (Org1 + Org2), via transient map ===
+[34m2026-12-21 13:43:42.668 CET 004e INFO[0m [chaincodeCmd] [34;1mchaincodeInvokeOrQuery[0m -> Chaincode invoke successful. result: status:200
+{"plan":"intention de traiter, log-rank, alpha 0.05"}
+581647be0748057eeec5327498814b645b5841e712b482beaccdc493b79cdcd0
+
+=== Analyse intermediaire privee (Org1 seule) ===
+[34m2026-12-21 13:43:46.426 CET 0030 INFO[0m [chaincodeCmd] [34;1mchaincodeInvokeOrQuery[0m -> Chaincode invoke successful. result: status:200
+{"note":"HR 0.72, p 0.03 - confidentiel"}
+4f48a86102bbc3fd7f8f30ce4607b925b8a0f707ab28b984e2e7bec029f79e4c
+
+=== OBSERVATION TRACK D : Org2 tente de lire l'analyse privee d'Org1 ===
+Error: endorsement failure during query. response: status:500 message:"GET_STATE failed: transaction ID: 8aa1dff23471030c0e95a992ed8156de59fe06529eb8c97b7b0db044e79f70d5: tx creator does not have read access permission on privatedata in chaincodeName:trial collectionName: collectionInterimAnalyses"
+--- Org2 lit le hash (autorise) :
+4f48a86102bbc3fd7f8f30ce4607b925b8a0f707ab28b984e2e7bec029f79e4c
+--- hash recalcule a partir du texte connu :
+4f48a86102bbc3fd7f8f30ce4607b925b8a0f707ab28b984e2e7bec029f79e4c  -
+--- Org2 lit le plan statistique (membre de la collection) :
+{"plan":"intention de traiter, log-rank, alpha 0.05"}
+
+=== Verrouillage des donnees (Org1) ===
+[34m2026-12-21 13:43:51.374 CET 004e INFO[0m [chaincodeCmd] [34;1mchaincodeInvokeOrQuery[0m -> Chaincode invoke successful. result: status:200 payload:"{\"docType\":\"protocol\",\"trialId\":\"T134335\",\"version\":1,\"protocolHash\":\"123534694c5185796e820524000f1f8fe581839c1a88a830c2e5a45fba9959fc\",\"primaryEndpoint\":\"overall_survival\",\"status\":\"DATA_LOCKED\",\"updatedAt\":\"2026-12-21T12:43:50.000Z\"}"
+
+=== Regle 1 : amendement apres verrouillage (doit etre refuse) ===
+Error: endorsement failure during invoke. response: status:500 message:"Amendement interdit : statut DATA_LOCKED (donnees verrouillees)"
+
+=== Regle 2 : outcome switching (doit etre refuse, hauteur inchangee) ===
+Blockchain info: {"height":11,"currentBlockHash":"GUn6yJeIgjcAJuw7L1qYVTJol77ImBwFUZAdsBaAECc=","previousBlockHash":"53MLChFXImCachUYrqkZQNSBRR7PkLI2inLzuQal4K4="}
+Error: endorsement failure during invoke. response: status:500 message:"Outcome switching detecte : endpoint publie \"progression_free_survival\" different de celui du protocole \"overall_survival\""
+Blockchain info: {"height":11,"currentBlockHash":"GUn6yJeIgjcAJuw7L1qYVTJol77ImBwFUZAdsBaAECc=","previousBlockHash":"53MLChFXImCachUYrqkZQNSBRR7PkLI2inLzuQal4K4="}
+
+=== Publication correcte du resultat ===
+[34m2026-12-21 13:44:01.677 CET 004e INFO[0m [chaincodeCmd] [34;1mchaincodeInvokeOrQuery[0m -> Chaincode invoke successful. result: status:200 payload:"{\"docType\":\"protocol\",\"trialId\":\"T134335\",\"version\":1,\"protocolHash\":\"123534694c5185796e820524000f1f8fe581839c1a88a830c2e5a45fba9959fc\",\"primaryEndpoint\":\"overall_survival\",\"status\":\"RESULTS_PUBLISHED\",\"updatedAt\":\"2026-12-21T12:44:01.000Z\"}"
+
+=== Historique du protocole ===
+{
+  "txId": "b4d56e27f5bef64775e0999acb4d966f178e17332d103daff6b5e6b7d28611aa",
+  "date": "2026-12-21T12:44:01.000Z",
+  "status": "RESULTS_PUBLISHED"
+}
+{
+  "txId": "acb86a98e6d2d6f2d997973345e65428bf1c4230b10f25ff5e4d9fc69ddc55d5",
+  "date": "2026-12-21T12:43:50.000Z",
+  "status": "DATA_LOCKED"
+}
+{
+  "txId": "6491c4b692367734bf9a47eb51378d60d4b7572616ecba5d1420395fb005efbe",
+  "date": "2026-12-21T12:43:39.000Z",
+  "status": "RECRUITING"
+}
+{
+  "txId": "834197039c5973b547e655818a0e75d19479aaf3d17043422f45707575a1a50e",
+  "date": "2026-12-21T12:43:35.000Z",
+  "status": "REGISTERED"
+}
