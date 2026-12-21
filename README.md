@@ -5,9 +5,9 @@
 | Role | Member |
 |---|---|
 | R1 - Fabric operator | Abdelli Mohamed El Amin |
-| R2 - Hedera operator | Mohamed Bounefla |
-| R3 - Integrator & tester | Bouleksa Abderhmen |
-| R4 - Analyst & report lead | Meghzili Abderrahmen |
+| R2 - Hedera operator | Bouleksa Abderhmen |
+| R3 - Integrator & tester |  Meghzili Abderrahmen|
+| R4 - Analyst & report lead | Bounefla Mohamed |
 
 Repository: https://github.com/MedAmineABDELLI/Block-chain-projetc
 
