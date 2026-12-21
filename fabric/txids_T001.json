@@ -1,0 +1,20 @@
+{
+  "txId": "bc6d4795545f46b5b425241a3f759a3d83fa4e9c522f222173fd9359218ff40e",
+  "timestamp": "2026-12-20T13:56:48.000Z",
+  "status": "RESULTS_PUBLISHED"
+}
+{
+  "txId": "9d7b8d9d454f34c39bcebf53c2d0b7bc66ada0cfdf6352bd6c2bce83128a21ff",
+  "timestamp": "2026-12-20T13:53:05.000Z",
+  "status": "DATA_LOCKED"
+}
+{
+  "txId": "e7e2c23f271261746eb9a9aafda2077df158a919133ec96ec9c06d0e50bb009c",
+  "timestamp": "2026-12-20T13:10:09.000Z",
+  "status": "RECRUITING"
+}
+{
+  "txId": "fcb9154005fb37aadf7857255d9c044cfb8a1e48acb9ed158dde9f04fd3623ba",
+  "timestamp": "2026-12-20T12:55:13.000Z",
+  "status": "REGISTERED"
+}
