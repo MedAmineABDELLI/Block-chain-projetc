@@ -1,0 +1,10 @@
+> d4-hedera@1.0.0 check
+> node check.js 4a4a9c223d9da17e90f94457cac92f036bec56af99b89ba391de09172e608a25
+
+Looking for Fabric transaction 4a4a9c223d9da17e90f94457cac92f036bec56af99b89ba391de09172e608a25 on HCS topic 0.0.12089748...
+Record ID         : T013055/DATA_LOCKED
+HCS sequence      : 3
+Consensus time    : 1798592194.937783104
+HCS public hash   : 959abd67fa7d9b39df624d3b6f35860da75e76a9aedd03dcd3cbd421ba3b5ebe
+Recomputed hash   : 959abd67fa7d9b39df624d3b6f35860da75e76a9aedd03dcd3cbd421ba3b5ebe
+MATCH: record + private salt produce the hash anchored on Hedera.

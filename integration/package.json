@@ -1,0 +1,21 @@
+{
+  "name": "d4-hedera",
+  "version": "1.0.0",
+  "description": "D4 - hashes sales du protocole d'essai clinique sur un topic HCS",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "topic": "node createTopic.js",
+    "publish-records": "node publish.js",
+    "read": "node read.js",
+    "test:r3": "node --test tests/test-r3.js",
+    "link": "node link.js",
+    "check": "node check.js"
+  },
+  "dependencies": {
+    "@hiero-ledger/sdk": "^2.91.0",
+    "dotenv": "^17.0.0"
+  }
+}

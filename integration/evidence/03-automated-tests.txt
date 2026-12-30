@@ -1,0 +1,17 @@
+> d4-hedera@1.0.0 test:r3
+> node --test tests/test-r3.js
+
+✔ 1. Canonical JSON produces the same result regardless of key order (1.494311ms)
+✔ 2. Original record verifies with the correct salt and hash (0.290081ms)
+✔ 3. Modified record is rejected (0.265483ms)
+✔ 4. Incorrect salt is rejected (0.163947ms)
+✔ 5. Valid HCS message is decoded correctly (1.873986ms)
+✔ 6. Malformed HCS message is rejected (0.346826ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 93.114831

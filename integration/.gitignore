@@ -1,0 +1,11 @@
+node_modules/
+.env
+**/.env
+salts.json
+**/salts.json
+
+# Local Hedera state
+topic.json
+anchors.json
+topic_backup.json
+tampered_record.json

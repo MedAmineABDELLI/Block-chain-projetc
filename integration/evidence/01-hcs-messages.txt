@@ -1,0 +1,29 @@
+> d4-hedera@1.0.0 read
+> node read.js
+
+Topic      : 0.0.12089748
+Memo       : D4 clinical-trial integrity
+Submit key : 02b87f08a6cef0f7cb27247eaa793994ba208fb9934b17a92bb99071030a177f98
+HashScan   : https://hashscan.io/testnet/topic/0.0.12089748
+
+#1  2026-12-30T00:56:30.343549883Z  (1798592190.343549883)
+  payeur       : 0.0.12014542
+  running hash : AuoBe+bg0fdsvkatIBOdAGPqoqXpZWj2FKWWcIERPPZFu7o0g8Y2HNNjIrmuD0zN
+  message      : {"recordId":"T013055/REGISTERED","fabricTxId":"fb17fe2bfa1a5112ddaf426edcdcd4146cb7ac4eaeaa3bcae04fb2d23190ad63","hash":"068cc0d014dde575fcd3da0a53ed148fbe4483e5916ff099c69ed47108345a11"}
+
+#2  2026-12-30T00:56:32.658112778Z  (1798592192.658112778)
+  payeur       : 0.0.12014542
+  running hash : G3pSvRv28PlJKU+YASu65IMzbCdCxwDKqO7dORlba8suRgusLtiiAyHsc7AsJQla
+  message      : {"recordId":"T013055/RECRUITING","fabricTxId":"df3cb909fc0d9142dd9b524cf928a2fb08399f12436aa14e529abcf0248ec638","hash":"8e6b3bef4347b0a6a607aeb2c8dd0fbed717804d5a1874e5bb005b4ff8cd520e"}
+
+#3  2026-12-30T00:56:34.937783104Z  (1798592194.937783104)
+  payeur       : 0.0.12014542
+  running hash : K/DvICCFMnQ4mSz+vhbg+woIWzJpJl4gfubXOO+zlrZ7/LPFKA7VRK8mrfab1z5J
+  message      : {"recordId":"T013055/DATA_LOCKED","fabricTxId":"4a4a9c223d9da17e90f94457cac92f036bec56af99b89ba391de09172e608a25","hash":"959abd67fa7d9b39df624d3b6f35860da75e76a9aedd03dcd3cbd421ba3b5ebe"}
+
+#4  2026-12-30T00:56:36.977801859Z  (1798592196.977801859)
+  payeur       : 0.0.12014542
+  running hash : BvIDOb1MAC4/jmyBO/S8Ij8F2lmQD0u1vmg/Juswe+7sH5Gkl1vEIo91DEr6VkOP
+  message      : {"recordId":"T013055/RESULTS_PUBLISHED","fabricTxId":"8d6c7248fce3fb65503e41a1d3c966f76c6d8e421a0af3aa832f2bc753de78b4","hash":"572372981424a59c21efce9faa5da1cf2801b432bf39da994d6ff171bbc159a0"}
+
+4 message(s). Aucune donnee de l'essai n'est visible, seulement des hashes.
