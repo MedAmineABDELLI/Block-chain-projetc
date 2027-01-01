@@ -1,0 +1,31 @@
+Fresh Fabric export verification
+Trial: T20270101233510
+
+Looking for Fabric transaction 2de33dc821462e0a9d48fc88f16b1bdb660f8f02b53e8e428ebbdeec034ef4bc on HCS topic 0.0.12089748...
+Record ID         : T20270101233510/REGISTERED
+HCS sequence      : 5
+Consensus time    : 1798843086.582035104
+HCS public hash   : 5eceae39536a916cb5d7ae56f55cd4a70bc39489b1105db2a3d14585042bfe0e
+Recomputed hash   : 5eceae39536a916cb5d7ae56f55cd4a70bc39489b1105db2a3d14585042bfe0e
+MATCH: record + private salt produce the hash anchored on Hedera.
+Looking for Fabric transaction 00d69c8f82e6f095c4e4ee6b2a9b34be9590980ad447da2522c8c8980732f3c1 on HCS topic 0.0.12089748...
+Record ID         : T20270101233510/RECRUITING
+HCS sequence      : 6
+Consensus time    : 1798843120.118344771
+HCS public hash   : c56079b0005bc071b7ceb3df4d3442f1add23a96344c0b080ab6471834ea730a
+Recomputed hash   : c56079b0005bc071b7ceb3df4d3442f1add23a96344c0b080ab6471834ea730a
+MATCH: record + private salt produce the hash anchored on Hedera.
+Looking for Fabric transaction 592f9ba2bc71305051831bbc5936f4c9b0e4c4ec5730caad6f83a6cad91bf601 on HCS topic 0.0.12089748...
+Record ID         : T20270101233510/DATA_LOCKED
+HCS sequence      : 7
+Consensus time    : 1798843213.469998104
+HCS public hash   : 1ad63eda0b8f76c36a43101c1032d4ca55c8e7422dafad272a8ab7c13e3df884
+Recomputed hash   : 1ad63eda0b8f76c36a43101c1032d4ca55c8e7422dafad272a8ab7c13e3df884
+MATCH: record + private salt produce the hash anchored on Hedera.
+Looking for Fabric transaction 7f47156b5526a2a3a72b26986edc9f2214f10faaf1380953d745b044df1181a5 on HCS topic 0.0.12089748...
+Record ID         : T20270101233510/RESULTS_PUBLISHED
+HCS sequence      : 8
+Consensus time    : 1798843251.222013104
+HCS public hash   : fe634a821be03bcff7834bc4f6029d43a348e657d839296288c51271a75c3c01
+Recomputed hash   : fe634a821be03bcff7834bc4f6029d43a348e657d839296288c51271a75c3c01
+MATCH: record + private salt produce the hash anchored on Hedera.

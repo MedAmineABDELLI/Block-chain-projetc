@@ -1,0 +1,44 @@
+
+> d4-hedera@1.0.0 test:r3
+> node --test tests/test-r3.js
+
+TAP version 13
+# Subtest: 1. Canonical JSON produces the same result regardless of key order
+ok 1 - 1. Canonical JSON produces the same result regardless of key order
+  ---
+  duration_ms: 1.507158
+  ...
+# Subtest: 2. Original record verifies with the correct salt and hash
+ok 2 - 2. Original record verifies with the correct salt and hash
+  ---
+  duration_ms: 0.298425
+  ...
+# Subtest: 3. Modified record is rejected
+ok 3 - 3. Modified record is rejected
+  ---
+  duration_ms: 0.266486
+  ...
+# Subtest: 4. Incorrect salt is rejected
+ok 4 - 4. Incorrect salt is rejected
+  ---
+  duration_ms: 0.171016
+  ...
+# Subtest: 5. Valid HCS message is decoded correctly
+ok 5 - 5. Valid HCS message is decoded correctly
+  ---
+  duration_ms: 2.049153
+  ...
+# Subtest: 6. Malformed HCS message is rejected
+ok 6 - 6. Malformed HCS message is rejected
+  ---
+  duration_ms: 0.348614
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 104.771361
